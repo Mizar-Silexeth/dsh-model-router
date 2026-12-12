@@ -1,7 +1,7 @@
 {
   "name": "dsh-model-router",
   "version": "0.1.0",
-  "description": "DSH 模型调度中枢：任务感知跨平台路由 + 直调调度 + Agent CLI 注册表（codex/opencode/claude-code）+ 费用账本，三层目录热更新",
+  "description": "DSH external coding CLI dispatch and historical model-dispatch ledger; model calls use the official subagent route.",
   "type": "module",
   "main": "lib/index.js",
   "files": [

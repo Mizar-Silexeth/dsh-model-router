@@ -1,5 +1,12 @@
-# dsh-model-router：模型调度中枢（跨平台路由 + 直调 + Agent CLI 注册表 + 费用账本）。
+# dsh-model-router：CLI 调度 + 历史账本。
+# 模型调用统一走官方 subagent / ctx.llm；旧目录工具仅保留为显式兼容开关。
 # 行 id 必须是稳定的：面板开关与 `dsh plugin ... remove` 都按它寻址。
 - insert:
     - id: model-router
       name: dsh-model-router
+      config:
+        enableModelDispatch: false
+        enableRoutePlan: false
+        enableCatalogManage: false
+        enableLedger: true
+        enableAgentDispatch: true
